@@ -1,0 +1,29 @@
+Depth Anything V2 Small — third-party model attribution
+
+Original model: Depth Anything V2 Small
+Authors: The Depth Anything V2 authors (including Lihe Yang, Bingyi Kang,
+Zilong Huang, Zhen Zhao, Xiaogang Xu, Jiashi Feng, and Hengshuang Zhao).
+Original model repository:
+https://huggingface.co/depth-anything/Depth-Anything-V2-Small
+Pinned original model revision: 03876f8651c73a60fe4c2c48294e09fcb6838fcf
+Project: https://github.com/DepthAnything/Depth-Anything-V2
+
+ONNX conversion / quantized export: ONNX Community
+Repository: https://huggingface.co/onnx-community/depth-anything-v2-small
+Pinned export revision: 4472b7362082ad9968fee890ca0f1e5aca36b93d
+Original filename: onnx/model_quantized.onnx
+Redistributed filename: depth-anything-v2-small-int8.onnx
+
+The redistributed ONNX file is byte-identical to that upstream quantized export.
+Raverter renamed the file and supplied a download manifest and checksums;
+Raverter did not train or modify the distributed model weights.
+
+SHA-256: fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d
+Size: 27258801 bytes
+
+The original Small model and the selected ONNX export identify Apache-2.0
+as their license. The complete Apache License 2.0 text accompanies this model
+in LICENSE-APACHE-2.0.txt. This release covers only the Small model; licenses
+for other Depth Anything variants must be evaluated separately.
+
+No endorsement by the original authors or ONNX Community is implied.
